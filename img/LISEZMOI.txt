@@ -1,0 +1,4 @@
+Ajoutez ici deux captures d'écran (format paysage, environ 1600 x 1000 px) :
+- haytham.jpg : le site haytham-chirane.com
+- syrven.jpg : la boutique SYRVEN
+Elles apparaîtront automatiquement sur le portfolio.
